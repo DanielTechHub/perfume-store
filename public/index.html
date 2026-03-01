@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Luxe Parfums — Premium luxury fragrances from around the world. Discover your signature scent.">
+  <title>Luxe Parfums — Premium Luxury Fragrances</title> 
+  <link rel="icon" href="img/photo-1594035910387-fea47794261f.jpeg">
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/products.css">
+  <style>
+    /* ─── Homepage Extras ─── */
+    .about-section { background: var(--bg-section, #121220); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .about-img { border-radius: var(--radius-lg); overflow: hidden; aspect-ratio: 4/5; }
+    .about-img img { width: 100%; height: 100%; object-fit: cover; }
+    .about-eyebrow { font-size: 0.75rem; letter-spacing: 4px; text-transform: uppercase; color: var(--primary); margin-bottom: 16px; font-weight: 500; }
+    .about-desc { color: var(--text-muted); line-height: 1.9; margin-bottom: 24px; }
+    .about-features { display: flex; flex-direction: column; gap: 14px; margin-bottom: 28px; }
+    .about-feature { display: flex; align-items: center; gap: 12px; font-size: 0.9rem; }
+    .about-feature i { color: var(--primary); width: 18px; }
+    @media (max-width: 992px) { .about-grid { grid-template-columns: 1fr; gap: 30px; } }
+
+    /* Why Choose Us */
+    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    @media (max-width: 768px) { .why-grid { grid-template-columns: 1fr; } }
+    .why-card {
+      background: var(--bg-card, #1a1a2e);
+      border: 1px solid var(--border, rgba(255,255,255,0.07));
+      border-radius: var(--radius-md);
+      padding: 36px 28px;
+      text-align: center;
+      transition: var(--transition);
+    }
+    .why-card:hover { border-color: rgba(200,150,62,0.3); transform: translateY(-6px); box-shadow: var(--shadow-md); }
+    .why-icon {
+      width: 72px; height: 72px;
+      border-radius: 50%;
+      background: rgba(200,150,62,0.1);
+      border: 1px solid rgba(200,150,62,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.6rem;
+      color: var(--primary);
+      margin: 0 auto 20px;
+    }
+    .why-card h4 { margin-bottom: 10px; font-size: 1.1rem; }
+    .why-card p { color: var(--text-muted); font-size: 0.88rem; line-height: 1.7; }
+
+    /* Newsletter */
+    .newsletter-section {
+      background: linear-gradient(135deg, var(--secondary) 0%, var(--dark) 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .newsletter-section::before {
+      content: '';
+      position: absolute;
+      top: -50%; left: -10%;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(200,150,62,0.06) 0%, transparent 60%);
+      pointer-events: none;
+    }
+    .newsletter-inner { text-align: center; max-width: 560px; margin: 0 auto; position: relative; z-index: 1; }
+    .newsletter-form { display: flex; gap: 12px; margin-top: 24px; }
+    .newsletter-form input {
+      flex: 1;
+      padding: 14px 20px;
+      background: var(--glass);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-full);
+      color: var(--text-main, #f8f4ef);
+      font-size: 0.95rem;
+    }
+    .newsletter-form input::placeholder { color: var(--text-muted); }
+    .newsletter-form input:focus { border-color: var(--primary); outline: none; }
+    @media (max-width: 576px) { .newsletter-form { flex-direction: column; } }
+
+    /* Footer */
+    footer {
+      background: var(--footer-bg, #060610);
+      border-top: 1px solid var(--glass-border);
+      padding: 60px 0 24px;
+    }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.5fr; gap: 40px; margin-bottom: 40px; }
+    @media (max-width: 992px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 30px; } }
+    @media (max-width: 576px) { .footer-grid { grid-template-columns: 1fr; } }
+    .footer-brand-desc { color: var(--text-muted); font-size: 0.88rem; line-height: 1.8; margin: 14px 0 20px; max-width: 280px; }
+    .footer-social { display: flex; gap: 10px; }
+    .footer-col-title { font-size: 0.72rem; letter-spacing: 3px; text-transform: uppercase; color: var(--primary); margin-bottom: 18px; font-weight: 600; }
+    .footer-links { display: flex; flex-direction: column; gap: 10px; }
+    .footer-link { font-size: 0.88rem; color: var(--text-muted); transition: var(--transition); }
+    .footer-link:hover { color: var(--primary); padding-left: 6px; }
+    .footer-contact-item { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 12px; font-size: 0.88rem; color: var(--text-muted); }
+    .footer-contact-item i { color: var(--primary); margin-top: 2px; width: 16px; flex-shrink: 0; }
+    .footer-contact-item a { color: var(--text-muted); transition: var(--transition); }
+    .footer-contact-item a:hover { color: var(--primary); }
+    .footer-bottom { border-top: 1px solid var(--glass-border); padding-top: 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .footer-bottom p { font-size: 0.82rem; color: var(--text-muted); }
+    .footer-bottom a { color: var(--primary); }
+
+    /* Brands */
+    .brands-section { background: var(--bg-section, #121220); padding: 40px 0; }
+    .brands-row { display: flex; align-items: center; justify-content: center; gap: 40px; flex-wrap: wrap; }
+    .brand-item { font-family: var(--font-heading); font-size: 1.2rem; color: var(--text-muted); letter-spacing: 3px; text-transform: uppercase; transition: var(--transition); }
+    .brand-item:hover { color: var(--primary); }
+  </style>
+</head>
+<body>
+
+<!-- ─── Loading ─────────────────────────────── -->
+<div class="loading-overlay" id="pageLoader">
+  <div style="text-align:center">
+    <div class="spinner" style="margin:0 auto 16px"></div>
+    <p style="font-family:var(--font-heading);color:var(--primary);letter-spacing:4px;font-size:0.85rem">LUXE PARFUMS</p>
+  </div>
+</div>
+
+<!-- ─── Navbar ──────────────────────────────── -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon"><i class="fa-solid fa-droplet"></i></div>
+      <div class="logo-text">
+        <span class="logo-name">Luxe Parfums</span>
+        <span class="logo-tagline">Premium Fragrances</span>
+      </div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="shop.html" class="nav-link">Shop</a></li>
+      <li><a href="shop.html?category=men" class="nav-link">Men</a></li>
+      <li><a href="shop.html?category=women" class="nav-link">Women</a></li>
+      <li><a href="contact.html" class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-icon-btn" id="searchToggle" title="Search"><i class="fa-solid fa-magnifying-glass"></i></button>
+      <button class="nav-icon-btn" id="themeToggle" title="Toggle theme"><i class="fa-solid fa-sun"></i></button>
+      <button class="nav-icon-btn" id="cartIcon" title="Cart" style="position:relative">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" style="display:none">0</span>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <!-- Search Bar -->
+  <div class="search-bar" id="searchBar">
+    <form class="search-form" id="searchFormNav">
+      <input type="text" class="search-input" placeholder="Search fragrances, brands...">
+      <button type="submit" class="btn btn-primary btn-sm">Search</button>
+    </form>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu-overlay" id="mobileOverlay"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" id="mobileClose"><i class="fa-solid fa-xmark"></i></button>
+  <nav class="mobile-nav-links">
+    <a href="index.html" class="mobile-nav-link"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="shop.html" class="mobile-nav-link"><i class="fa-solid fa-store"></i> Shop All</a>
+    <a href="shop.html?category=men" class="mobile-nav-link"><i class="fa-solid fa-person"></i> Men</a>
+    <a href="shop.html?category=women" class="mobile-nav-link"><i class="fa-solid fa-person-dress"></i> Women</a>
+    <a href="shop.html?category=unisex" class="mobile-nav-link"><i class="fa-solid fa-users"></i> Unisex</a>
+    <a href="cart.html" class="mobile-nav-link"><i class="fa-solid fa-bag-shopping"></i> Cart</a>
+    <a href="contact.html" class="mobile-nav-link"><i class="fa-solid fa-envelope"></i> Contact</a>
+  </nav>
+  <div class="mobile-contact-info">
+    <p>Need help?</p>
+    <a href="mailto:mosesdanielngbede001@gmail.com">mosesdanielngbede001@gmail.com</a><br>
+    <a href="tel:08082747239">📞 08082747239</a>
+  </div>
+</div>
+
+<!-- ─── HERO ─────────────────────────────────── -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?w=1800&q=80" alt="Luxury Perfume" loading="eager">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-content container">
+    <div class="hero-text">
+      <div class="hero-eyebrow">The Art of Luxury Fragrance</div>
+      <h1 class="hero-title">
+        <span>Discover Your</span>
+        <span class="line-gold">Signature Scent</span>
+        <span class="line-italic">— Unforgettable</span>
+      </h1>
+      <p class="hero-desc">
+        Explore our curated collection of rare, handcrafted fragrances. Each bottle tells a story of elegance, passion, and timeless beauty.
+      </p>
+      <div class="hero-actions">
+        <a href="shop.html" class="btn btn-primary btn-lg">
+          <i class="fa-solid fa-store"></i> Shop Now
+        </a>
+        <a href="shop.html?category=women" class="btn btn-outline btn-lg">
+          <i class="fa-solid fa-play"></i> Women's Collection
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item"><div class="stat-number">500+</div><div class="stat-label">Premium Scents</div></div>
+        <div class="stat-item"><div class="stat-number">50K+</div><div class="stat-label">Happy Customers</div></div>
+        <div class="stat-item"><div class="stat-number">10+</div><div class="stat-label">Years Excellence</div></div>
+        <div class="stat-item"><div class="stat-number">100%</div><div class="stat-label">Authentic</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Scroll</span>
+    <div class="scroll-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+  </div>
+</section>
+
+<!-- ─── BRANDS BAR ───────────────────────────── -->
+<div class="brands-section">
+  <div class="container">
+    <div class="brands-row">
+      <span class="brand-item">Luxe Parfums</span>
+      <span style="color:var(--primary);font-size:0.5rem">✦</span>
+      <span class="brand-item">Maison Élite</span>
+      <span style="color:var(--primary);font-size:0.5rem">✦</span>
+      <span class="brand-item">Noir Essence</span>
+      <span style="color:var(--primary);font-size:0.5rem">✦</span>
+      <span class="brand-item">La Lumière</span>
+      <span style="color:var(--primary);font-size:0.5rem">✦</span>
+      <span class="brand-item">Oud Royale</span>
+    </div>
+  </div>
+</div>
+
+<!-- ─── FEATURED PRODUCTS ────────────────────── -->
+<section class="section" id="featured">
+  <div class="container">
+    <div class="section-header fade-in">
+      <p class="subtitle">Handpicked For You</p>
+      <h2>Featured Collection</h2>
+      <div class="divider"></div>
+      <p>Each fragrance is a masterpiece — carefully crafted with the world's finest ingredients.</p>
+    </div>
+    <div class="products-grid" id="featuredProducts">
+      <!-- Loaded by JS -->
+    </div>
+    <div style="text-align:center;margin-top:40px" class="fade-in">
+      <a href="shop.html" class="btn btn-outline btn-lg">
+        <i class="fa-solid fa-store"></i> View All Products
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ─── ABOUT SECTION ────────────────────────── -->
+<section class="section about-section" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="fade-in-left">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1563170351-be82bc888aa4?w=800&q=80" alt="About Luxe Parfums" loading="lazy">
+        </div>
+      </div>
+      <div class="fade-in-right">
+        <p class="about-eyebrow">Our Heritage</p>
+        <h2 style="margin-bottom:20px">The Art of<br><span class="text-gold">Luxury Perfumery</span></h2>
+        <p class="about-desc">
+          Born from a passion for exceptional fragrances, Luxe Parfums has been crafting olfactory masterpieces for over a decade. We source the rarest ingredients from the world's most prestigious gardens and distilleries.
+        </p>
+        <p class="about-desc">
+          Every bottle in our collection is a journey — from the first breath of bergamot to the lingering warmth of aged amber. We believe fragrance is the most intimate form of self-expression.
+        </p>
+        <div class="about-features">
+          <div class="about-feature"><i class="fa-solid fa-circle-check"></i> 100% Authentic Premium Ingredients</div>
+          <div class="about-feature"><i class="fa-solid fa-circle-check"></i> Exclusive & Limited Edition Collections</div>
+          <div class="about-feature"><i class="fa-solid fa-circle-check"></i> Cruelty-Free & Ethically Sourced</div>
+          <div class="about-feature"><i class="fa-solid fa-circle-check"></i> Expert Fragrance Consultation</div>
+        </div>
+        <a href="shop.html" class="btn btn-primary">
+          <i class="fa-solid fa-store"></i> Explore Collection
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── BEST SELLERS ──────────────────────────── -->
+<section class="section" id="bestsellers">
+  <div class="container">
+    <div class="section-header fade-in">
+      <p class="subtitle">Customer Favourites</p>
+      <h2>Best Sellers</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="carousel-wrapper">
+      <div class="carousel-track" id="bestSellersTrack"></div>
+    </div>
+    <div class="carousel-nav">
+      <button class="carousel-btn prev"><i class="fa-solid fa-arrow-left"></i></button>
+      <button class="carousel-btn next"><i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+  </div>
+</section>
+
+<!-- ─── WHY CHOOSE US ─────────────────────────── -->
+<section class="section" style="background:var(--bg-section,#121220)">
+  <div class="container">
+    <div class="section-header fade-in">
+      <p class="subtitle">Why Luxe Parfums</p>
+      <h2>The Luxe Promise</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-in">
+        <div class="why-icon"><i class="fa-solid fa-gem"></i></div>
+        <h4>100% Authentic</h4>
+        <p>Every fragrance is carefully verified for authenticity. We source directly from master perfumers and certified distilleries worldwide.</p>
+      </div>
+      <div class="why-card fade-in" style="transition-delay:0.1s">
+        <div class="why-icon"><i class="fa-solid fa-truck-fast"></i></div>
+        <h4>Free Shipping</h4>
+        <p>Enjoy complimentary shipping on orders above ₦50,000. All orders are carefully packaged in our signature luxury gift boxes.</p>
+      </div>
+      <div class="why-card fade-in" style="transition-delay:0.2s">
+        <div class="why-icon"><i class="fa-solid fa-rotate-left"></i></div>
+        <h4>30-Day Returns</h4>
+        <p>Not satisfied? Return any unopened fragrance within 30 days for a full refund. Your satisfaction is our guarantee.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ─── NEWSLETTER ────────────────────────────── -->
+<section class="section newsletter-section">
+  <div class="container">
+    <div class="newsletter-inner fade-in">
+      <p style="font-size:0.75rem;letter-spacing:4px;text-transform:uppercase;color:var(--primary);margin-bottom:12px">Stay Updated</p>
+      <h2>Join The Luxe Circle</h2>
+      <p style="color:var(--text-muted);margin-top:12px">Subscribe for exclusive offers, new arrivals, and fragrance stories delivered to your inbox.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Your email address..." required>
+        <button type="submit" class="btn btn-primary">Subscribe</button>
+      </form>
+      <p style="font-size:0.75rem;color:var(--text-muted);margin-top:12px">No spam. Unsubscribe anytime. <span class="text-gold">10% off</span> your first order.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ─── FOOTER ────────────────────────────────── -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="nav-logo" style="margin-bottom:4px">
+          <div class="logo-icon"><i class="fa-solid fa-droplet"></i></div>
+          <div class="logo-text">
+            <span class="logo-name">Luxe Parfums</span>
+            <span class="logo-tagline">Premium Fragrances</span>
+          </div>
+        </div>
+        <p class="footer-brand-desc">Crafting exceptional fragrances that tell your story. Where luxury meets the art of scent.</p>
+        <div class="footer-social">
+          <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-title">Shop</p>
+        <div class="footer-links">
+          <a href="shop.html" class="footer-link">All Fragrances</a>
+          <a href="shop.html?category=men" class="footer-link">Men's Collection</a>
+          <a href="shop.html?category=women" class="footer-link">Women's Collection</a>
+          <a href="shop.html?category=unisex" class="footer-link">Unisex</a>
+          <a href="shop.html?bestSeller=true" class="footer-link">Best Sellers</a>
+          <a href="shop.html?new=true" class="footer-link">New Arrivals</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-title">Help</p>
+        <div class="footer-links">
+          <a href="contact.html" class="footer-link">Contact Us</a>
+          <a href="#" class="footer-link">Shipping Info</a>
+          <a href="#" class="footer-link">Returns Policy</a>
+          <a href="#" class="footer-link">Fragrance Guide</a>
+          <a href="#" class="footer-link">FAQ</a>
+          <a href="admin/login.html" class="footer-link">Admin</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer-col-title">Contact Us</p>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <a href="mailto:mosesdanielngbede001@gmail.com">mosesdanielngbede001@gmail.com</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-phone"></i>
+          <a href="tel:08082747239">08082747239</a>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>Lagos, Nigeria</span>
+        </div>
+        <div class="footer-contact-item">
+          <i class="fa-solid fa-clock"></i>
+          <span>Mon – Sat: 9AM – 6PM</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 <a href="#">Luxe Parfums</a>. All rights reserved.</p>
+      <p>Made with <span style="color:#e74c3c">♥</span> in Nigeria</p>
+      <div style="display:flex;gap:16px">
+        <a href="#" style="font-size:0.78rem;color:var(--text-muted)">Privacy Policy</a>
+        <a href="#" style="font-size:0.78rem;color:var(--text-muted)">Terms of Service</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Back to Top -->
+<button id="backToTop" title="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<!-- Scripts -->
+<script src="js/main.js"></script>
+<script src="js/products.js"></script>
+<script>
+  // Remove loading overlay
+  window.addEventListener('load', () => {
+    const loader = document.getElementById('pageLoader');
+    if (loader) { loader.style.opacity = '0'; setTimeout(() => loader.remove(), 500); }
+  });
+</script>
+</body>
+</html>

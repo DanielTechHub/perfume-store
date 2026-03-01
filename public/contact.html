@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us — Luxe Parfums</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/main.css"><link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/hero.css"><link rel="stylesheet" href="css/contact.css">
+  <style>
+    footer { background: var(--footer-bg,#060610); border-top: 1px solid var(--glass-border); padding: 40px 0 24px; }
+    .footer-inner { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px; }
+    .footer-inner p, .footer-inner a { font-size:0.82rem; color:var(--text-muted); }
+    .footer-inner a:hover { color:var(--primary); }
+    .footer-social { display:flex; gap:10px; }
+  </style>
+</head>
+<body>
+<nav class="navbar scrolled" id="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="nav-logo">
+      <div class="logo-icon"><i class="fa-solid fa-droplet"></i></div>
+      <div class="logo-text"><span class="logo-name">Luxe Parfums</span><span class="logo-tagline">Premium Fragrances</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Home</a></li>
+      <li><a href="shop.html" class="nav-link">Shop</a></li>
+      <li><a href="contact.html" class="nav-link active">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="nav-icon-btn" id="themeToggle"><i class="fa-solid fa-sun"></i></button>
+      <button class="nav-icon-btn" id="cartIcon" style="position:relative">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" style="display:none">0</span>
+      </button>
+      <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu-overlay" id="mobileOverlay"></div>
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-menu-close" id="mobileClose"><i class="fa-solid fa-xmark"></i></button>
+  <nav class="mobile-nav-links">
+    <a href="index.html" class="mobile-nav-link"><i class="fa-solid fa-house"></i> Home</a>
+    <a href="shop.html" class="mobile-nav-link"><i class="fa-solid fa-store"></i> Shop</a>
+    <a href="cart.html" class="mobile-nav-link"><i class="fa-solid fa-bag-shopping"></i> Cart</a>
+    <a href="contact.html" class="mobile-nav-link active"><i class="fa-solid fa-envelope"></i> Contact</a>
+  </nav>
+</div>
+
+<!-- Page Hero -->
+<div class="page-hero" style="min-height:240px">
+  <div class="container page-hero-content">
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span class="current">Contact</span></div>
+    <h1>Get In Touch</h1>
+    <p class="hero-desc">We'd love to hear from you. Send us a message and we'll respond within 24 hours.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="contact-layout">
+
+      <!-- Contact Info -->
+      <div>
+        <div class="contact-info-card fade-in-left">
+          <h3>Talk To Us</h3>
+          <p>Have questions about our fragrances? Need help choosing the perfect scent? We're here for you.</p>
+          <div class="contact-items">
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <div class="contact-item-label">Email Us</div>
+                <div class="contact-item-value">
+                  <a href="mailto:mosesdanielngbede001@gmail.com">mosesdanielngbede001@gmail.com</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+              <div>
+                <div class="contact-item-label">Call Us</div>
+                <div class="contact-item-value">
+                  <a href="tel:08082747239">08082747239</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+              <div>
+                <div class="contact-item-label">WhatsApp</div>
+                <div class="contact-item-value">
+                  <a href="https://wa.me/2348082747239" target="_blank">+234 808 274 7239</a>
+                </div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <div class="contact-item-label">Visit Us</div>
+                <div class="contact-item-value">Lagos, Nigeria</div>
+              </div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+              <div>
+                <div class="contact-item-label">Business Hours</div>
+                <div class="contact-item-value">Mon – Sat: 9:00 AM – 6:00 PM</div>
+              </div>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" class="social-link" title="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-link" title="Twitter"><i class="fa-brands fa-twitter"></i></a>
+            <a href="https://wa.me/2348082747239" class="social-link" title="WhatsApp" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+          <div class="map-placeholder">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <p>Lagos, Nigeria</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="fade-in-right">
+        <div class="contact-form-card">
+          <h3>Send Us a Message</h3>
+          <form id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactName">Your Name *</label>
+                <input type="text" id="contactName" class="form-control" placeholder="John Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Email Address *</label>
+                <input type="email" id="contactEmail" class="form-control" placeholder="you@example.com" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="contactPhone">Phone (Optional)</label>
+                <input type="tel" id="contactPhone" class="form-control" placeholder="08012345678">
+              </div>
+              <div class="form-group">
+                <label for="contactSubject">Subject</label>
+                <select id="contactSubject" class="form-control">
+                  <option value="General Inquiry">General Inquiry</option>
+                  <option value="Order Support">Order Support</option>
+                  <option value="Product Question">Product Question</option>
+                  <option value="Wholesale">Wholesale</option>
+                  <option value="Feedback">Feedback</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="contactMessage">Your Message *</label>
+              <textarea id="contactMessage" class="form-control" rows="6" placeholder="Tell us how we can help you..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-lg w-100" style="width:100%;justify-content:center">
+              <i class="fa-solid fa-paper-plane"></i> Send Message
+            </button>
+          </form>
+        </div>
+
+        <!-- FAQ Section -->
+        <div style="margin-top:30px">
+          <h3 style="margin-bottom:20px;font-size:1.2rem">Frequently Asked Questions</h3>
+          <div class="faq-item">
+            <button class="faq-question">How long does shipping take? <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>We process orders within 24 hours. Delivery takes 2–5 business days within Lagos and 5–10 days for other states. Express shipping is also available.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Are your fragrances authentic? <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>Absolutely! Every fragrance in our collection is 100% authentic, sourced directly from certified perfumers and official distributors. We guarantee authenticity on every purchase.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">What is your return policy? <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>We offer a 30-day return policy on all unopened, unused fragrances in their original packaging. Contact us to initiate a return or exchange.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">Do you offer gift wrapping? <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>Yes! All our orders come in our signature luxury gift packaging. For special occasions, we also offer custom gift wrapping with a personalized message.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">How can I track my order? <i class="fa-solid fa-plus"></i></button>
+            <div class="faq-answer"><p>Once your order ships, you'll receive a tracking number via email (mosesdanielngbede001@gmail.com). You can also call us at 08082747239 for real-time updates.</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-inner">
+      <p>© 2024 <a href="index.html">Luxe Parfums</a>. All rights reserved.</p>
+      <div class="footer-social">
+        <a href="#" class="social-link"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" class="social-link"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://wa.me/2348082747239" class="social-link"><i class="fa-brands fa-whatsapp"></i></a>
+      </div>
+      <div>
+        <a href="mailto:mosesdanielngbede001@gmail.com" style="margin-right:16px"><i class="fa-solid fa-envelope"></i> mosesdanielngbede001@gmail.com</a>
+        <a href="tel:08082747239"><i class="fa-solid fa-phone"></i> 08082747239</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop"><i class="fa-solid fa-arrow-up"></i></button>
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

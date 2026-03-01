@@ -1,0 +1,10 @@
+[
+  {
+    "id": "admin-001",
+    "name": "Admin",
+    "email": "mosesdanielngbede001@gmail.com",
+    "password": "$2a$10$xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "role": "admin",
+    "createdAt": "2024-01-01T00:00:00.000Z"
+  }
+]

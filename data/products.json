@@ -1,0 +1,338 @@
+[
+  {
+    "id": "1",
+    "name": "Midnight Oud",
+    "brand": "Luxe Parfums",
+    "price": 45000,
+    "originalPrice": 55000,
+    "category": "men",
+    "description": "A rich, smoky blend of rare oud wood from the forests of Laos, infused with dark amber and black rose. This opulent fragrance captures the essence of mystery and masculinity, leaving a trail of sophistication wherever you go.",
+    "notes": {
+      "top": ["Black Pepper", "Bergamot", "Saffron"],
+      "middle": ["Oud Wood", "Black Rose", "Patchouli"],
+      "base": ["Dark Amber", "Musk", "Sandalwood"]
+    },
+    "sizes": ["30ml", "50ml", "100ml"],
+    "rating": 4.8,
+    "reviews": 124,
+    "stock": 50,
+    "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600",
+    "images": [
+      "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600",
+      "https://images.unsplash.com/photo-1590736969596-cf6ea5de63a2?w=600",
+      "https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=600"
+    ],
+    "featured": true,
+    "bestSeller": true,
+    "new": false,
+    "tags": ["woody", "oriental", "oud"]
+  },
+  {
+    "id": "2",
+    "name": "Rose Éternelle",
+    "brand": "Maison Élite",
+    "price": 38000,
+    "originalPrice": 45000,
+    "category": "women",
+    "description": "An eternal dance of the finest Bulgarian roses, kissed by the warmth of creamy vanilla and soft musk. This timeless feminine fragrance is a declaration of grace and sensuality.",
+    "notes": {
+      "top": ["Bulgarian Rose", "Lychee", "Bergamot"],
+      "middle": ["Jasmine", "Peony", "Iris"],
+      "base": ["Vanilla", "White Musk", "Cedarwood"]
+    },
+    "sizes": ["30ml", "50ml", "100ml"],
+    "rating": 4.9,
+    "reviews": 256,
+    "stock": 75,
+    "image": "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600",
+    "images": [
+      "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600",
+      "https://images.unsplash.com/photo-1571781418606-70265b9cce90?w=600",
+      "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600"
+    ],
+    "featured": true,
+    "bestSeller": true,
+    "new": false,
+    "tags": ["floral", "romantic", "feminine"]
+  },
+  {
+    "id": "3",
+    "name": "Velvet Noir",
+    "brand": "Noir Essence",
+    "price": 52000,
+    "originalPrice": 62000,
+    "category": "unisex",
+    "description": "A daring and seductive unisex scent that merges dark velvet florals with smoky leather and rich amber. Bold, confident, and utterly unforgettable.",
+    "notes": {
+      "top": ["Black Currant", "Cardamom", "Grapefruit"],
+      "middle": ["Dark Rose", "Violet", "Leather"],
+      "base": ["Amber", "Oud", "Benzoin"]
+    },
+    "sizes": ["50ml", "100ml"],
+    "rating": 4.7,
+    "reviews": 98,
+    "stock": 30,
+    "image": "https://images.unsplash.com/photo-1541643600914-78b084683702?w=600",
+    "images": [
+      "https://images.unsplash.com/photo-1541643600914-78b084683702?w=600",
+      "https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=600",
+      "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600"
+    ],
+    "featured": true,
+    "bestSeller": false,
+    "new": true,
+    "tags": ["oriental", "leather", "unisex"]
+  },
+  {
+    "id": "4",
+    "name": "Citrus Bloom",
+    "brand": "Maison Élite",
+    "price": 29000,
+    "originalPrice": 35000,
+    "category": "women",
+    "description": "A refreshing burst of sun-ripened citrus flowers with a heart of delicate jasmine and a base of warm sandalwood. The perfect daytime fragrance for the modern woman.",
+    "notes": {
+      "top": ["Mandarin", "Lemon", "Neroli"],
+      "middle": ["Jasmine", "Orange Blossom", "White Tea"],
+      "base": ["Sandalwood", "Musk", "Amber"]
+    },
+    "sizes": ["30ml", "50ml", "100ml"],
+    "rating": 4.6,
+    "reviews": 187,
+    "stock": 90,
+    "image": "https://images.unsplash.com/photo-1571781418606-70265b9cce90?w=600",
+    "images": [
+      "https://images.unsplash.com/photo-1571781418606-70265b9cce90?w=600",
+      "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600",
+      "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600"
+    ],
+    "featured": false,
+    "bestSeller": true,
+    "new": false,
+    "tags": ["citrus", "fresh", "floral"]
+  },
+  {
+    "id": "5",
+    "name": "Cedar & Amber",
+    "brand": "Luxe Parfums",
+    "price": 41000,
+    "originalPrice": 50000,
+    "category": "men",
+    "description": "A noble and distinguished blend of aged cedarwood and golden amber, enriched with hints of vetiver and leather. A fragrance for the man who commands respect.",
+    "notes": {
+      "top": ["Bergamot", "Elemi", "Pink Pepper"],
+      "middle": ["Cedarwood", "Vetiver", "Leather"],
+      "base": ["Amber", "Labdanum", "Musk"]
+    },
+    "sizes": ["50ml", "100ml"],
+    "rating": 4.7,
+    "reviews": 143,
+    "stock": 45,
+    "image": "https://images.unsplash.com/photo-1590736969596-cf6ea5de63a2?w=600",
+    "images": [
+      "https://images.unsplash.com/photo-1590736969596-cf6ea5de63a2?w=600",
+      "https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=600",
+      "https://images.unsplash.com/photo-1541643600914-78b084683702?w=600"
+    ],
+    "featured": false,
+    "bestSeller": true,
+    "new": false,
+    "tags": ["woody", "amber", "masculine"]
+  },
+  {
+    "id": "6",
+    "name": "Oriental Musk",
+    "brand": "Noir Essence",
+    "price": 35000,
+    "originalPrice": 42000,
+    "category": "unisex",
+    "description": "An intoxicating oriental blend of white musk and exotic spices, warmed by incense and rich resins. A fragrance that transcends boundaries.",
+    "notes": {
+      "top": ["Saffron", "Cinnamon", "Aldehydes"],
+      "middle": ["Rose", "Incense", "Jasmine"],
+      "base": ["White Musk", "Tonka Bean", "Labdanum"]
+    },
+    "sizes": ["30ml", "50ml", "100ml"],
+    "rating": 4.5,
+    "reviews": 76,
+    "stock": 60,
+    "image": "https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=600",
+    "images": [
+      "https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=600",
+      "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600",
+      "https://images.unsplash.com/photo-1590736969596-cf6ea5de63a2?w=600"
+    ],
+    "featured": false,
+    "bestSeller": false,
+    "new": true,
+    "tags": ["oriental", "musk", "spicy"]
+  },
+  {
+    "id": "7",
+    "name": "La Femme",
+    "brand": "Maison Élite",
+    "price": 48000,
+    "originalPrice": 58000,
+    "category": "women",
+    "description": "The ultimate feminine statement. A luxurious bouquet of fresh peony and rare iris, sitting on a velvety base of creamy woods and white musk. Sophisticated, sensual, eternal.",
+    "notes": {
+      "top": ["Calabrian Bergamot", "Mandarin", "Raspberry"],
+      "middle": ["Peony", "Iris", "Rose"],
+      "base": ["Cashmere Wood", "White Musk", "Ambrette"]
+    },
+    "sizes": ["50ml", "100ml"],
+    "rating": 4.9,
+    "reviews": 312,
+    "stock": 40,
+    "image": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600",
+    "images": [
+      "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600",
+      "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600",
+      "https://images.unsplash.com/photo-1571781418606-70265b9cce90?w=600"
+    ],
+    "featured": true,
+    "bestSeller": true,
+    "new": false,
+    "tags": ["floral", "feminine", "luxury"]
+  },
+  {
+    "id": "8",
+    "name": "Black Intense",
+    "brand": "Noir Essence",
+    "price": 55000,
+    "originalPrice": 65000,
+    "category": "men",
+    "description": "An intense, powerful composition of blackened woods, volcanic minerals, and dark spices. This is not just a fragrance — it's a declaration.",
+    "notes": {
+      "top": ["Black Basalt", "Cracked Pepper", "Juniper"],
+      "middle": ["Smoked Leather", "Black Oud", "Cumin"],
+      "base": ["Vetiver", "Frankincense", "Dark Amber"]
+    },
+    "sizes": ["50ml", "100ml"],
+    "rating": 4.8,
+    "reviews": 89,
+    "stock": 25,
+    "image": "https://images.unsplash.com/photo-1619994121345-b61cd610c5a6?w=600",
+    "images": [
+      "https://images.unsplash.com/photo-1619994121345-b61cd610c5a6?w=600",
+      "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600",
+      "https://images.unsplash.com/photo-1590736969596-cf6ea5de63a2?w=600"
+    ],
+    "featured": true,
+    "bestSeller": false,
+    "new": true,
+    "tags": ["woody", "dark", "intense"]
+  },
+  {
+    "id": "9",
+    "name": "Floral Fantasy",
+    "brand": "Maison Élite",
+    "price": 32000,
+    "originalPrice": 38000,
+    "category": "women",
+    "description": "A dreamy, whimsical floral fantasy that captures the magic of a garden in full bloom. Light, airy, and utterly enchanting.",
+    "notes": {
+      "top": ["Violet Leaves", "Pink Pepper", "Bergamot"],
+      "middle": ["Lily of the Valley", "Freesia", "Magnolia"],
+      "base": ["Musk", "Amber", "Sandalwood"]
+    },
+    "sizes": ["30ml", "50ml", "100ml"],
+    "rating": 4.6,
+    "reviews": 201,
+    "stock": 80,
+    "image": "https://images.unsplash.com/photo-1596994838756-a8e73d2ab975?w=600",
+    "images": [
+      "https://images.unsplash.com/photo-1596994838756-a8e73d2ab975?w=600",
+      "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=600",
+      "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?w=600"
+    ],
+    "featured": false,
+    "bestSeller": true,
+    "new": false,
+    "tags": ["floral", "light", "feminine"]
+  },
+  {
+    "id": "10",
+    "name": "Aqua Marine",
+    "brand": "Luxe Parfums",
+    "price": 36000,
+    "originalPrice": 44000,
+    "category": "men",
+    "description": "A fresh aquatic journey across crystalline seas. Cooling sea spray, driftwood, and mineral notes combine for a clean, invigorating masculine scent.",
+    "notes": {
+      "top": ["Sea Salt", "Citrus Zest", "Aquozone"],
+      "middle": ["Driftwood", "Vetiver", "Green Tea"],
+      "base": ["Cedarwood", "White Musk", "Ambergris"]
+    },
+    "sizes": ["50ml", "100ml"],
+    "rating": 4.5,
+    "reviews": 167,
+    "stock": 65,
+    "image": "https://images.unsplash.com/photo-1547887538-047c4e9c7e8e?w=600",
+    "images": [
+      "https://images.unsplash.com/photo-1547887538-047c4e9c7e8e?w=600",
+      "https://images.unsplash.com/photo-1590736969596-cf6ea5de63a2?w=600",
+      "https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=600"
+    ],
+    "featured": false,
+    "bestSeller": false,
+    "new": false,
+    "tags": ["aquatic", "fresh", "masculine"]
+  },
+  {
+    "id": "11",
+    "name": "Sensual Vanilla",
+    "brand": "Noir Essence",
+    "price": 42000,
+    "originalPrice": 50000,
+    "category": "unisex",
+    "description": "Luxuriously warm and inviting, this sensual unisex fragrance wraps you in a veil of Madagascar vanilla, tonka bean, and soft musks. Comforting yet deeply seductive.",
+    "notes": {
+      "top": ["Bergamot", "Lemon", "Geranium"],
+      "middle": ["Heliotrope", "Jasmine", "Orris"],
+      "base": ["Madagascar Vanilla", "Tonka Bean", "Sandalwood"]
+    },
+    "sizes": ["30ml", "50ml", "100ml"],
+    "rating": 4.7,
+    "reviews": 134,
+    "stock": 55,
+    "image": "https://images.unsplash.com/photo-1583759136431-8ec3d9c1a0a0?w=600",
+    "images": [
+      "https://images.unsplash.com/photo-1583759136431-8ec3d9c1a0a0?w=600",
+      "https://images.unsplash.com/photo-1587017539504-67cfbddac569?w=600",
+      "https://images.unsplash.com/photo-1541643600914-78b084683702?w=600"
+    ],
+    "featured": false,
+    "bestSeller": true,
+    "new": false,
+    "tags": ["vanilla", "warm", "sensual"]
+  },
+  {
+    "id": "12",
+    "name": "Royal Oud",
+    "brand": "Luxe Parfums",
+    "price": 60000,
+    "originalPrice": 75000,
+    "category": "men",
+    "description": "The crown jewel of our collection. Premium aged oud from the Arabian Peninsula, layered with rose absolute, saffron, and golden amber. Fit for royalty.",
+    "notes": {
+      "top": ["Rose Absolute", "Saffron", "Bergamot"],
+      "middle": ["Royal Oud", "Agarwood", "Jasmine"],
+      "base": ["Golden Amber", "Sandalwood", "Musk"]
+    },
+    "sizes": ["50ml", "100ml"],
+    "rating": 5.0,
+    "reviews": 67,
+    "stock": 20,
+    "image": "https://images.unsplash.com/photo-1525904097878-94fb15835963?w=600",
+    "images": [
+      "https://images.unsplash.com/photo-1525904097878-94fb15835963?w=600",
+      "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=600",
+      "https://images.unsplash.com/photo-1590736969596-cf6ea5de63a2?w=600"
+    ],
+    "featured": true,
+    "bestSeller": false,
+    "new": false,
+    "tags": ["oud", "royal", "premium"]
+  }
+]

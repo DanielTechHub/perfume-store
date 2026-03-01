@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard — Luxe Parfums</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/admin.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+<div class="admin-layout" id="dashboardPage">
+  <!-- Sidebar -->
+  <aside class="admin-sidebar" id="adminSidebar">
+    <div class="sidebar-header">
+      <div style="width:40px;height:40px;background:linear-gradient(135deg,var(--primary),var(--primary-light));border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--dark);font-size:1rem;flex-shrink:0"><i class="fa-solid fa-droplet"></i></div>
+      <div>
+        <div class="sidebar-logo">Luxe Parfums</div>
+        <div class="sidebar-subtitle">Admin Panel</div>
+      </div>
+    </div>
+    <nav class="sidebar-nav">
+      <p class="sidebar-section-title">Main</p>
+      <a class="sidebar-link active" data-section="dashboard">
+        <i class="fa-solid fa-chart-line"></i> Dashboard
+      </a>
+      <a class="sidebar-link" data-section="products">
+        <i class="fa-solid fa-bottle-water"></i> Products
+        <span class="sidebar-badge">12</span>
+      </a>
+      <a class="sidebar-link" data-section="orders">
+        <i class="fa-solid fa-box"></i> Orders
+      </a>
+      <p class="sidebar-section-title">Customer</p>
+      <a class="sidebar-link" data-section="messages">
+        <i class="fa-solid fa-envelope"></i> Messages
+      </a>
+      <p class="sidebar-section-title">Settings</p>
+      <a class="sidebar-link" href="../index.html">
+        <i class="fa-solid fa-globe"></i> View Website
+      </a>
+      <a class="sidebar-link" id="logoutBtn" style="cursor:pointer">
+        <i class="fa-solid fa-right-from-bracket"></i> Logout
+      </a>
+    </nav>
+    <div class="sidebar-footer">
+      <div>Logged in as</div>
+      <a href="mailto:mosesdanielngbede001@gmail.com">mosesdanielngbede001@gmail.com</a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="admin-main">
+    <!-- Topbar -->
+    <div class="admin-topbar">
+      <div>
+        <h2>Dashboard</h2>
+        <p style="font-size:0.8rem;color:var(--text-muted)">Welcome back, <span id="adminName">Admin</span></p>
+      </div>
+      <div class="admin-user-info">
+        <span style="font-size:0.82rem;color:var(--text-muted)">mosesdanielngbede001@gmail.com</span>
+        <div class="admin-avatar">A</div>
+      </div>
+    </div>
+
+    <!-- ─── Dashboard Section ─── -->
+    <div id="section-dashboard" class="admin-section">
+      <!-- Stats Cards -->
+      <div class="stats-grid">
+        <div class="stat-card gold">
+          <div class="stat-card-icon"><i class="fa-solid fa-naira-sign"></i></div>
+          <div>
+            <div class="stat-value" id="statRevenue">₦0</div>
+            <div class="stat-title">Total Revenue</div>
+          </div>
+        </div>
+        <div class="stat-card green">
+          <div class="stat-card-icon"><i class="fa-solid fa-box"></i></div>
+          <div>
+            <div class="stat-value" id="statOrders">0</div>
+            <div class="stat-title">Total Orders</div>
+          </div>
+        </div>
+        <div class="stat-card blue">
+          <div class="stat-card-icon"><i class="fa-solid fa-bottle-water"></i></div>
+          <div>
+            <div class="stat-value" id="statProducts">0</div>
+            <div class="stat-title">Products</div>
+          </div>
+        </div>
+        <div class="stat-card purple">
+          <div class="stat-card-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div>
+            <div class="stat-value" id="statSubscribers">0</div>
+            <div class="stat-title">Subscribers</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts -->
+      <div class="charts-grid">
+        <div class="chart-card">
+          <div class="chart-card-title">
+            <span>Monthly Revenue</span>
+            <span style="font-size:0.72rem;color:var(--text-muted)">Last 6 months</span>
+          </div>
+          <canvas id="salesChart" height="200"></canvas>
+        </div>
+        <div class="chart-card">
+          <div class="chart-card-title">
+            <span>Sales by Category</span>
+          </div>
+          <canvas id="categoryChart" height="200"></canvas>
+        </div>
+      </div>
+
+      <!-- Recent Orders -->
+      <div class="admin-table-card">
+        <div class="admin-table-header">
+          <span class="admin-table-title">Recent Orders</span>
+          <button class="btn btn-dark btn-sm" onclick="document.querySelector('[data-section=orders]').click()">View All</button>
+        </div>
+        <div style="overflow-x:auto">
+          <table class="admin-table">
+            <thead>
+              <tr>
+                <th>Order ID</th><th>Customer</th><th>Amount</th><th>Status</th><th>Date</th>
+              </tr>
+            </thead>
+            <tbody id="recentOrdersBody">
+              <tr><td colspan="5" style="text-align:center;color:var(--text-muted);padding:30px">No orders yet</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── Products Section ─── -->
+    <div id="section-products" class="admin-section" style="display:none">
+      <div class="admin-table-card">
+        <div class="admin-table-header">
+          <span class="admin-table-title">Products Management</span>
+          <button class="btn btn-primary btn-sm" onclick="LuxeApp.showToast('Add product feature coming soon!','info')">
+            <i class="fa-solid fa-plus"></i> Add Product
+          </button>
+        </div>
+        <div style="overflow-x:auto">
+          <table class="admin-table">
+            <thead>
+              <tr><th>Image</th><th>Name</th><th>Category</th><th>Price</th><th>Stock</th><th>Rating</th><th>Actions</th></tr>
+            </thead>
+            <tbody id="productsTableBody">
+              <tr><td colspan="7" style="text-align:center;padding:30px;color:var(--text-muted)"><div class="spinner" style="margin:auto"></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── Orders Section ─── -->
+    <div id="section-orders" class="admin-section" style="display:none">
+      <div class="admin-table-card">
+        <div class="admin-table-header">
+          <span class="admin-table-title">Orders Management</span>
+        </div>
+        <div style="overflow-x:auto">
+          <table class="admin-table">
+            <thead>
+              <tr><th>Order ID</th><th>Customer</th><th>Items</th><th>Total</th><th>Status</th><th>Date</th></tr>
+            </thead>
+            <tbody id="ordersTableBody">
+              <tr><td colspan="6" style="text-align:center;padding:40px;color:var(--text-muted)">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <!-- ─── Messages Section ─── -->
+    <div id="section-messages" class="admin-section" style="display:none">
+      <div class="admin-table-card">
+        <div class="admin-table-header">
+          <span class="admin-table-title">Customer Messages</span>
+        </div>
+        <div style="overflow-x:auto">
+          <table class="admin-table">
+            <thead>
+              <tr><th>Name</th><th>Email</th><th>Subject</th><th>Message</th><th>Status</th></tr>
+            </thead>
+            <tbody id="messagesTableBody">
+              <tr><td colspan="5" style="text-align:center;padding:40px;color:var(--text-muted)">Loading...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<!-- Mobile Menu Toggle -->
+<button class="admin-menu-toggle" id="adminMenuToggle">
+  <i class="fa-solid fa-bars"></i>
+</button>
+
+<script>
+  window.LuxeApp = {
+    API_BASE: '/api',
+    showToast: (message, type='info') => {
+      let container = document.getElementById('toast-container');
+      if(!container){container=document.createElement('div');container.id='toast-container';container.style.cssText='position:fixed;top:20px;right:20px;z-index:9999;display:flex;flex-direction:column;gap:10px;max-width:350px';document.body.appendChild(container);}
+      const toast=document.createElement('div');
+      const icons={success:'fa-circle-check',error:'fa-circle-xmark',info:'fa-circle-info'};
+      toast.style.cssText='background:#1a1a2e;border:1px solid rgba(255,255,255,0.1);border-radius:8px;padding:14px 18px;display:flex;align-items:center;gap:12px;box-shadow:0 8px 32px rgba(0,0,0,0.3);animation:slideIn 0.3s ease';
+      toast.innerHTML=`<i class="fa-solid ${icons[type]||icons.info}" style="color:${type==='success'?'#2ecc71':type==='error'?'#e74c3c':'#c8963e'}"></i><p style="font-size:0.88rem;color:#f8f4ef">${message}</p>`;
+      container.appendChild(toast);
+      setTimeout(()=>toast.remove(),4000);
+    },
+    starsHTML: (r) => {
+      let h='<span style="display:inline-flex;gap:2px">';
+      for(let i=1;i<=5;i++) h+=`<i class="fa-${i<=Math.floor(r)?'solid':'regular'} fa-star" style="color:#c8963e;font-size:0.75rem"></i>`;
+      return h+'</span>';
+    }
+  };
+</script>
+<script src="../js/admin.js"></script>
+</body>
+</html>

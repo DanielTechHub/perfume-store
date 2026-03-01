@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Login — Luxe Parfums</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/admin.css">
+  <style>
+    body { background: var(--dark,#0f0f1a) !important; }
+    .bg-particles { position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:0; }
+    .bg-orb { position:absolute;border-radius:50%;filter:blur(80px);opacity:0.06; }
+    .login-card { position:relative;z-index:1; }
+  </style>
+</head>
+<body>
+  <div class="bg-particles">
+    <div class="bg-orb" style="width:500px;height:500px;background:var(--primary);top:-100px;left:-100px"></div>
+    <div class="bg-orb" style="width:400px;height:400px;background:var(--secondary);bottom:-100px;right:-50px"></div>
+  </div>
+
+  <div class="admin-login-page" id="adminLogin">
+    <div class="login-card">
+      <div class="login-logo">
+        <div style="width:60px;height:60px;background:linear-gradient(135deg,var(--primary),var(--primary-light));border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:1.5rem;color:var(--dark);margin:0 auto 16px">
+          <i class="fa-solid fa-droplet"></i>
+        </div>
+        <h2>Luxe Parfums</h2>
+        <p>Admin Portal</p>
+      </div>
+      <div class="login-error" id="loginError"></div>
+      <form id="adminLoginForm">
+        <div class="form-group">
+          <label for="adminEmail">Email Address</label>
+          <input type="email" id="adminEmail" class="form-control" placeholder="admin@example.com" value="mosesdanielngbede001@gmail.com" required>
+        </div>
+        <div class="form-group" style="position:relative">
+          <label for="adminPassword">Password</label>
+          <input type="password" id="adminPassword" class="form-control" placeholder="••••••••" value="admin123" required>
+          <button type="button" onclick="togglePass()" style="position:absolute;right:14px;bottom:12px;background:none;border:none;color:var(--text-muted);cursor:pointer">
+            <i class="fa-solid fa-eye" id="passToggleIcon"></i>
+          </button>
+        </div>
+        <button type="submit" class="btn btn-primary w-100 btn-lg" style="width:100%;justify-content:center;margin-top:8px">
+          Login <i class="fa-solid fa-arrow-right"></i>
+        </button>
+      </form>
+      <div style="text-align:center;margin-top:20px;font-size:0.8rem;color:var(--text-muted)">
+        <a href="../index.html" style="color:var(--primary)"><i class="fa-solid fa-arrow-left"></i> Back to Website</a>
+      </div>
+      <div style="margin-top:16px;padding:12px;background:rgba(200,150,62,0.08);border:1px solid rgba(200,150,62,0.15);border-radius:8px;font-size:0.78rem;color:var(--text-muted);text-align:center">
+        Default: admin123
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function togglePass() {
+      const input = document.getElementById('adminPassword');
+      const icon = document.getElementById('passToggleIcon');
+      input.type = input.type === 'password' ? 'text' : 'password';
+      icon.className = input.type === 'password' ? 'fa-solid fa-eye' : 'fa-solid fa-eye-slash';
+    }
+  </script>
+  <script>
+    window.LuxeApp = { API_BASE: '/api', showToast: (m,t) => console.log(t+':',m) };
+  </script>
+  <script src="../js/admin.js"></script>
+</body>
+</html>
